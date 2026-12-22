@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Chapter5Tasks.ConfigurationProvider/Chapter5Tasks.ConfigurationProvider.csproj" />
+  <Project Path="Chapter5Tasks.UI/Chapter5Tasks.UI.csproj" />
+  <Project Path="Chapter5Tasks.FileConfiguration/Chapter5Tasks.FileConfiguration.csproj" />
+  <Project Path="Chapter5Tasks.Core/Chapter5Tasks.Core.csproj" />
+  <Project Path="Chapter5Tasks.ConfigurationManagerConfiguration/Chapter5Tasks.ConfigurationManagerConfiguration.csproj" />
+</Solution>
